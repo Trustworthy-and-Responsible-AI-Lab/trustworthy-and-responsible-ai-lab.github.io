@@ -40,7 +40,7 @@
 - title: "Great Haste Makes Great Waste: Exploiting and Attacking Efficient Deep Learning"
   youtube_id: "sQPRYRNkLG0"
   speaker: "Sanghyun Hong"
-  event: "TrustML Scientist Seminar"
+  event: "TrustML Young Scientist Seminar"
   date: "Mar 2023"
   links:
     youtube: "https://youtu.be/sQPRYRNkLG0?si=VQaZLo6JMyMkyU81&t=4023"
@@ -58,7 +58,7 @@
   youtube_id: "UlXZkCbhlFI"
   speaker: "Sanghyun Hong"
   event: "USENIX Enigma 2021"
-  date: "Jan 2021"
+  date: "Feb 2021"
   links:
     youtube: "https://youtu.be/UlXZkCbhlFI?si=00zrAUv2o_APOs4U"
     paper: "https://www.usenix.org/conference/enigma2021/presentation/hong"

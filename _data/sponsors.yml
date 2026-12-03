@@ -32,10 +32,6 @@
   url: "https://www.hp.com"
   logo: "/assets/images/sponsors/hp.svg"
 
-- name: "Oregon Metals Initiative (OMI)"
-  url: "https://oregonmetals.org"
-  logo: "/assets/images/sponsors/omi.svg"
-
 - name: "AWS"
   url: "https://aws.amazon.com"
   logo: "/assets/images/sponsors/aws.svg"

@@ -25,7 +25,7 @@
     quantization and early exits, and the end-to-end resilience of large-scale
     inference pipelines.
   papers:
-    - "Hessian-aware Training for Enhancing DNNs Resilience to Parameter Corruptions"
+    - "Hessian-Aware Training for Enhancing DNN Resilience to Bitwise Corruptions in Their Parameters"
     - "Demystifying the Resilience of Large Language Model Inference: An End-to-End Perspective"
     - "Harnessing Input-adaptive Inference for Efficient VLN"
     - "Qu-ANTI-zation: Exploiting Neural Network Quantization for Achieving Adversarial Outcomes"
@@ -40,7 +40,7 @@
     prompt injection in web agents, time-of-check to time-of-use vulnerabilities, and how
     long-standing browser isolation guarantees break down in agentic settings.
   papers:
-    - "Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions"
+    - "Site Isolation Is Dead: How Site Isolation Is Broken in Agentic Browsers and Extensions"
     - "AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents"
     - "Mind the Gap: Time-of-Check to Time-of-Use Vulnerabilities in LLM-Enabled Agents"
 

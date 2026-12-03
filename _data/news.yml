@@ -15,7 +15,7 @@
   text: "A paper on using LLMs to identify critical exposure at Internet scale is accepted to AISec 2026, co-located with ACM CCS!"
 
 - date: "2026-09-16"
-  text: "I will serve as an Area Chair for ICLR 2026."
+  text: "I will serve as an Area Chair for ICLR 2027."
 
 - date: "2026-08-21"
   text: "Two papers accepted to EMNLP 2026 Findings. Congratulations Jaewoo and Leo!"
@@ -96,7 +96,7 @@
   text: "One paper is accepted to ACSAC 2024"
 
 - date: "2024-07-18"
-  text: "Delivered a keynote talk at AI Summer Security Workshop 2024"
+  text: "Delivered a keynote talk at AI Security Summer Workshop 2024"
 
 - date: "2024-07-16"
   text: "One paper is accepted to CIKM 2024"
@@ -111,7 +111,7 @@
   text: "Leo's contribution to <a href=\"https://arxiv.org/abs/2404.01231\" target=\"_blank\">Privacy-Backdoor paper is on arXiv</a>. Great job!"
 
 - date: "2024-03-01"
-  text: "Received Samsung 2023 GRO Award. Thanks Samsung!"
+  text: "Received Samsung 2024 GRO Award. Thanks Samsung!"
 
 - date: "2024-02-20"
   text: "My k-12 student (Ojas)'s paper will be in COLING 2024"
@@ -139,9 +139,6 @@
 
 - date: "2023-04-19"
   text: "Received Google Faculty Research Award 2023. Thanks Google Research!"
-
-- date: "2023-03-04"
-  text: "One paper is accepted at ICLR Workshop on Pitfalls of Limited Data and Computation for Trustworthy ML 2023"
 
 - date: "2023-01-31"
   text: "Received NSF SFS Award (co-PI). Thanks NSF!"

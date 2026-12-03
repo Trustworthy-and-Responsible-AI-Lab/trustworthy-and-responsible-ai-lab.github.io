@@ -69,7 +69,7 @@ undergrad_students:
     program: "CS (BS)"
 
   - name: Jaewoo Lim
-    year_start: 2025
+    year_start: 2026
     program: "CS (BS)"
     photo: "assets/images/people/jaewoo-lim.jpg"
 
@@ -86,8 +86,8 @@ undergrad_students:
 interns:
   - name: Heesung Jeong
     url: "https://seclab.skku.edu/people/heesung-jeong/"
-    affiliation: "SSKU CS"
-    period: "2025–2026"
+    affiliation: "Sungkyunkwan University"
+    period: "2026 Winter–Spring"
     program: "MS"
     photo: "/assets/images/people/heesung-jeong.jpg"
 
@@ -95,7 +95,6 @@ interns:
     affiliation: "Phillips Academy Andover"
     period: "2026 Summer"
     program: "HS"
-    photo: ""
     photo: "/assets/images/people/junhua-wei.jpg"
 
 alumni_highschool:
@@ -110,32 +109,60 @@ committee_only:
     url: "https://sites.google.com/view/sungbokshin"
     affiliation: "University of Maryland, College Park"
     program: "PhD, CS"
-    current: "PostDoc at INRIA"
+    current: "Assistant Professor at Sogang University"
   - name: John Conner Zontos
     program: "PhD, AI"
   - name: Allen Yan
-    program: "PhD, CS"
-  - name: Apurva Dilip Kokate
     program: "PhD, CS"
   - name: Jarrod Jeffrey Isaac Hollis
     program: "PhD, CS"
   - name: Radhika Gupta
     program: "MS, CS"
-  - name: Avani Abhay Sathe
-    program: "MS, CS"
   - name: Philiph Lee
     program: "MS, CS"
-  - name: Ryan Kennedy
+  - name: Ryan Kennedy Lee
     program: "MS, CS"
     current: "NetSPI"
     url: "https://www.netspi.com/"
+  - name: Yaolun Zhang
+    program: "PhD, AI"
+  - name: Yiyong Liu
+    affiliation: "CISPA Helmholtz Center for Information Security"
+    program: "PhD, CS"
+  - name: Jayoung Kim
+    affiliation: "KAIST"
+    program: "PhD, CS"
+  - name: Hyowon Wi
+    affiliation: "KAIST"
+    program: "PhD, CS"
+  - name: Raymond Baartmans
+    program: "PhD, CS"
+  - name: Shouwei Gao
+    program: "PhD, ECE"
+  - name: Yen-Chun Huang
+    program: "PhD, ECE"
+  - name: Amelia Kawasaki
+    program: "PhD, AI"
+  - name: Nikhil Tattikota
+    program: "MS, AI"
+  - name: Byron Magofna
+    program: "MS, AI"
+  - name: Chelsi Jain
+    program: "MS, CS"
+  - name: Andrew Le
+    program: "MS, AI"
+  - name: Ashwanth Kuppusami
+    program: "MS, CS"
+  - name: Soumiki Chattopadhyay
+    program: "MS, CS"
+  - name: Henry Okorie Ugorji
+    program: "PhD, Public Health"
+    current: "Oregon Health Authority"
+  - name: Stefan Ene
+    program: "BS, HC"
+    current: "MS at Stanford"
 
 alumni_ms:
-  - name: Eunjin Roh
-    degree: "CS (MS)"
-    year: 2025
-    current: "PhD student in our lab"
-
   - name: Gabriel Ritter
     degree: "CS (MS)"
     year: 2025
@@ -148,7 +175,7 @@ alumni_ms:
     url: "https://tahmid1406.github.io/Portfolio/"
     photo: "/assets/images/people/tahmid-prato.jpg"
 
-  - name: Lucas Ball
+  - name: Lucas Bell
     degree: "CS (MS)"
     year: 2024
     coadvisor: Yeongjin Jang
@@ -186,20 +213,28 @@ alumni_bs:
 
   - name: Leo Marchyok
     degree: "CS (BS)"
-    years: "2022–26"
+    years: "2022–25"
     current: "MS student in our lab"
 
   - name: Beth Sohler
     degree: "CS (BS)"
-    year: 2025
+    years: "2025–26"
+
+  - name: Natalia Zaitseva
+    degree: "CS (BS)"
+    years: "2025–26"
 
   - name: Aiden Gabriel
     degree: "CS (BS)"
-    year: 2025
+    years: "2025–26"
+
+  - name: Jongwon An
+    degree: "CS (BS)"
+    years: "2024–25"
 
   - name: Ajinkya Vijay Gokule
     degree: "CS (BS)"
-    years: "2024–25"
+    years: "2023–25"
 
   - name: Dongwoo Kang
     degree: "CS (BS)"
@@ -226,10 +261,14 @@ alumni_bs:
     year: 2023
     period: "2023 Spring"
 
-  - name: Peter Mora-Stevens
+  - name: Indika Seagoe
     degree: "CS (BS)"
     year: 2022
-    period: "2022 Winter"
+    period: "2022 Summer"
+
+  - name: Peter Mora-Stevens
+    degree: "CS (BS)"
+    years: "2021–22"
     current: "Uber, Inc."
 
   - name: Ryan Little

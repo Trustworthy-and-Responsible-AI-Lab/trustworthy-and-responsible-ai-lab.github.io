@@ -43,9 +43,9 @@ preprints:
     links:
       pdf: "https://arxiv.org/abs/2501.06686"
 
-  - title: "PrisonBreak: Jailbreaking Large Language Models with Fewer Than Twenty-Five Targeted Bit-flips"
+  - title: "PrisonBreak: Jailbreaking Large Language Models with at Most Twenty-Five Targeted Bit-flips"
     thumbnail: "/assets/images/papers/prisonbreak-jailbreaking-large-language-models-with-few.jpg"
-    authors: "Zachary Coalson, Jeonghyun Woo, Shiyang Chen, Yu Sun, Lishan Yang, Prashant Nair, Bo Fang, and Sanghyun Hong"
+    authors: "Zachary Coalson, Jeonghyun Woo, Chris S. Lin, Joyce Qu, Yu Sun, Shiyang Chen, Lishan Yang, Gururaj Saileshwar, Prashant Nair, Bo Fang, and Sanghyun Hong"
     lab_authors: ["Zachary Coalson", "Sanghyun Hong"]
     venue: "arXiv Preprint"
     year: 2024
@@ -85,16 +85,27 @@ preprints:
       code: "https://github.com/Sanghyun-Hong/Gradient-Shaping"
 
 papers:
+  - title: "Who Enforces CSP Correctly? Automated CSP Bug Discovery and Specification-Guided Validation"
+    authors: "Changoo Lee, Yongbi Son, Sanghyun Hong, and Sooel Son"
+    lab_authors: ["Sanghyun Hong"]
+    venue: "USENIX Security Symposium (USENIX Security)"
+    venue_short: "USENIX Sec."
+    year: 2027
+    type: conference
+    links:
+      pdf: ""
+
   - title: "How Do Hardware Faults Manifest Differently in LLM Agents?"
     thumbnail: "/assets/images/papers/how-do-hardware-faults-manifest-differently-in-llm-agen.jpg"
-    authors: "Aiden Rubey*, Zachary Coalson*, Cong Chen, Jean-Philippe Monteuuis, Jonathan Petit, and Sanghyun Hong (*equal contribution)"
+    authors: "Aiden Rubey, Zachary Coalson, Cong Chen, Jean-Philippe Monteuuis, Jonathan Petit, and Sanghyun Hong"
     lab_authors: ["Aiden Rubey", "Zachary Coalson", "Sanghyun Hong"]
-    venue: "NeurIPS Workshops on Machine Learning for Systems (MLforSystems) and AI for Good (AI4Good)"
+    venue: "NeurIPS Workshop on Machine Learning for Systems (MLforSystems)"
     venue_short: "NeurIPS-W"
     year: 2026
     type: workshop
     links:
       pdf: "https://arxiv.org/abs/2610.12756"
+      poster: "https://neurips.cc/virtual/2026/178966"
 
   - title: "Fail-Closed Alignment for Large Language Models"
     thumbnail: "/assets/images/papers/fail-closed-alignment-for-large-language-models.jpg"
@@ -106,7 +117,9 @@ papers:
     type: conference
     highlight: true
     links:
-      pdf: ""
+      pdf: "https://arxiv.org/abs/2602.16977"
+      code: "https://github.com/Trustworthy-and-Responsible-AI-Lab/Fail-Closed-Alignment"
+      poster: "https://neurips.cc/virtual/2026/poster/149405"
     bibtex: |
       @inproceedings{coalson2026failclosed,
         author    = {Zachary Coalson and Sanghyun Hong},
@@ -124,7 +137,7 @@ papers:
     year: 2026
     type: workshop
     links:
-      pdf: ""
+      pdf: "https://dl.acm.org/doi/10.1145/3847352.3848119"
     bibtex: |
       @inproceedings{pletinckx2026exposure,
         author    = {Stijn Pletinckx and Milad Nasr and Sanghyun Hong and
@@ -168,6 +181,7 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2608.29598"
       code: "https://github.com/ztcoalson/T2V-Resilience"
+      poster: "https://icml.cc/virtual/2026/76613"
 
   - title: "Adversarial Robustness of Implicit Neural Representation Based Classifiers"
     thumbnail: "/assets/images/papers/adversarial-robustness-of-implicit-neural-representation.jpg"
@@ -186,7 +200,7 @@ papers:
 
   - title: "When Can You Poison Rewards? A Tight Characterization of Reward Poisoning in Linear MDPs"
     thumbnail: "/assets/images/papers/when-can-you-poison-rewards-a-tight-characterization.jpg"
-    authors: "Jose Efraim Aguilar Escamilla, Haoyang Hong, Jiawei Li, Haoyu Zhao, Xuezhou Zhang, Sanghyun Hong, and Huazheng Wang"
+    authors: "Jose Efraim Aguilar Escamilla*, Haoyang Hong*, Jiawei Li*, Haoyu Zhao, Xuezhou Zhang, Sanghyun Hong, and Huazheng Wang (*equal contribution)"
     lab_authors: ["Jose Efraim Aguilar Escamilla", "Sanghyun Hong"]
     venue: "International Conference on Machine Learning (ICML)"
     venue_short: "ICML"
@@ -194,14 +208,13 @@ papers:
     type: conference
     highlight: true
     links:
-      pdf: "https://arxiv.org/abs/2604.10062"
+      pdf: "https://proceedings.mlr.press/v306/escamilla26a.html"
       code: "https://github.com/aguilarjose11/IntrinsicRobustness_ICML26"
-      talk: "https://icml.cc/virtual/2026/poster/63843"
-      poster: "https://icml.cc/media/PosterPDFs/ICML%202026/63843.png"
+      poster: "https://icml.cc/media/PosterPDFs/ICML%202026/64485.png"
 
   - title: "AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents"
     thumbnail: "/assets/images/papers/agentbreaker-evaluating-context-aware-indirect-prompt-i.jpg"
-    authors: "Yongbi Son*, Changoo Lee*, Dongwon Shin, Byoungyoung Lee, Sanghyun Hong, and Sooel Son (*equal contribution)"
+    authors: "Yongbi Son, Changoo Lee, Dongwon Shin, Byoungyoung Lee, Sanghyun Hong, and Sooel Son"
     lab_authors: ["Sanghyun Hong"]
     venue: "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)"
     venue_short: "ISSTA"
@@ -224,7 +237,7 @@ papers:
         doi       = {10.1145/3832165}
       }
 
-  - title: "Hessian-aware Training for Enhancing DNNs Resilience to Parameter Corruptions"
+  - title: "Hessian-Aware Training for Enhancing DNN Resilience to Bitwise Corruptions in Their Parameters"
     thumbnail: "/assets/images/papers/hessian-aware-training-for-enhancing-dnns-resilience-to.jpg"
     authors: "Tahmid Hasan Prato, Seijoon Kim, Lizhong Chen, and Sanghyun Hong"
     lab_authors: ["Tahmid Hasan Prato", "Sanghyun Hong"]
@@ -235,7 +248,7 @@ papers:
     links:
       pdf: "https://openreview.net/pdf?id=XxlQF4muso"
 
-  - title: "Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions"
+  - title: "Site Isolation Is Dead: How Site Isolation Is Broken in Agentic Browsers and Extensions"
     thumbnail: "/assets/images/papers/site-isolation-is-dead-how-site-isolation-is-broken-.jpg"
     authors: "Suyoung Lee, Seongho Keum, Changoo Lee, Dongwon Shin, Sanghyun Hong, Byoungyoung Lee, and Sooel Son"
     lab_authors: ["Sanghyun Hong"]
@@ -259,7 +272,17 @@ papers:
     links:
       pdf: "https://link.springer.com/article/10.1186/s40580-026-00534-4"
 
-  - title: "Hard Work Does Not Always Pay Off: Poisoning Attacks on Neural Architecture Search"
+  - title: "The Achilles' Heel of Spoofing-Aware Speaker Verification: A Module-Level Analysis of Adversarial Vulnerabilities"
+    authors: "Yowon Lee, Thien-Phuc Doan, Sanghyun Hong, and Souhwan Jung"
+    lab_authors: ["Sanghyun Hong"]
+    venue: "PeerJ Computer Science"
+    venue_short: "PeerJ CS"
+    year: 2026
+    type: journal
+    links:
+      pdf: "https://peerj.com/articles/cs-3744"
+
+  - title: "Hard Work Does Not Always Pay Off: On the Robustness of NAS to Data Poisoning"
     thumbnail: "/assets/images/papers/hard-work-does-not-always-pay-off-poisoning-attacks-on.jpg"
     authors: "Zachary Coalson, Huazheng Wang, Qingyun Wu, and Sanghyun Hong"
     lab_authors: ["Zachary Coalson", "Sanghyun Hong"]
@@ -280,7 +303,7 @@ papers:
     year: 2025
     type: journal
     links:
-      pdf: "https://arxiv.org/abs/2405.06073"
+      pdf: "https://ieeexplore.ieee.org/document/11263781/"
 
   - title: "When Does Wasm Malware Detection Fail? A Systematic Analysis of Their Robustness to Evasion"
     thumbnail: "/assets/images/papers/when-does-wasm-malware-detection-fail-a-systematic-a.jpg"
@@ -291,7 +314,8 @@ papers:
     year: 2025
     type: conference
     links:
-      pdf: ""
+      pdf: "https://ieeexplore.ieee.org/document/11334336/"
+      code: "https://github.com/SKKU-SecLab/SWAMPED"
       talk: "https://conf.researchr.org/details/ase-2025/ase-2025-papers/241/When-Does-Wasm-Malware-Detection-Fail-A-Systematic-Analysis-of-Their-Robustness-to-E"
 
   - title: "Mind the Gap: Time-of-Check to Time-of-Use Vulnerabilities in LLM-Enabled Agents"
@@ -304,6 +328,7 @@ papers:
     type: workshop
     links:
       pdf: "https://arxiv.org/abs/2508.17155"
+      poster: "https://neurips.cc/virtual/2025/129110"
 
   - title: "IF-Guide: Influence Function-Guided Detoxification of LLMs"
     thumbnail: "/assets/images/papers/if-guide-influence-function-guided-detoxification-of-ll.jpg"
@@ -317,6 +342,9 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2506.01790"
       code: "https://github.com/ztcoalson/IF-Guide"
+      poster: "https://neurips.cc/media/PosterPDFs/NeurIPS%202025/117716.png"
+      talk: "https://slideslive.com/39047893"
+      slides: "https://neurips.cc/media/neurips-2025/Slides/117716.pdf"
     bibtex: |
       @inproceedings{coalson2025ifguide,
         author    = {Zachary Coalson and Juhan Bae and Nicholas Carlini and Sanghyun Hong},
@@ -327,7 +355,7 @@ papers:
 
   - title: "Demystifying the Resilience of Large Language Model Inference: An End-to-End Perspective"
     thumbnail: "/assets/images/papers/demystifying-the-resilience-of-large-language-model.jpg"
-    authors: "Yu Sun, Zachary Coalson, Shiyang Chen, Hang Liu, Sanghyun Hong, Zhao Zhang, Bo Fang, and Lishan Yang"
+    authors: "Yu Sun, Zachary Coalson, Shiyang Chen, Hang Liu, Zhao Zhang, Sanghyun Hong, Bo Fang, and Lishan Yang"
     lab_authors: ["Zachary Coalson", "Sanghyun Hong"]
     venue: "ACM/IEEE Supercomputing Conference (SC)"
     venue_short: "SC"
@@ -350,6 +378,8 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2508.09262"
       code: "https://github.com/trustworthy-and-responsible-ai-lab/adaptive-vision-and-language-navigation"
+      poster: "https://iccv.thecvf.com/media/PosterPDFs/ICCV%202025/429.png"
+      slides: "https://iccv.thecvf.com/media/iccv-2025/Slides/429.pdf"
 
   - title: "Evaluating Robustness of Reference-based Phishing Detectors"
     thumbnail: "/assets/images/papers/evaluating-robustness-of-reference-based-phishing-de.jpg"
@@ -386,6 +416,7 @@ papers:
     links:
       pdf: "https://www.usenix.org/conference/usenixsecurity25/presentation/keum"
       code: "https://github.com/WSP-LAB/PrivateInvestigator"
+      slides: "https://www.usenix.org/system/files/sec25_slides_keum.pdf"
 
   - title: "Evaluating Memorization in Parameter-Efficient Fine-tuning"
     thumbnail: "/assets/images/papers/evaluating-memorization-in-parameter-efficient-fine-tun.jpg"
@@ -398,6 +429,8 @@ papers:
     award: "Oral"
     links:
       pdf: "https://openreview.net/pdf/db2b148e222c698467d8d34c9bfa4c5a2a0b8046.pdf"
+      poster: "https://icml.cc/virtual/2025/50017"
+      talk: "https://icml.cc/virtual/2025/50018"
 
   - title: "MADCAT: Combating Malware Detection Under Concept Drift with Test-Time Adaptation"
     thumbnail: "/assets/images/papers/madcat-combating-malware-detection-under-concept-drift.jpg"
@@ -409,8 +442,9 @@ papers:
     type: workshop
     links:
       pdf: "https://arxiv.org/abs/2505.18734"
+      poster: "https://icml.cc/virtual/2025/48076"
 
-  - title: "Visualizationary: Automating Design Feedback for Visualization Designers using LLMs"
+  - title: "Visualizationary: Automating Design Feedback for Visualization Designers Using Large Language Models"
     thumbnail: "/assets/images/papers/visualizationary-automating-design-feedback-for-visuali.jpg"
     authors: "Sungbok Shin, Sanghyun Hong, and Niklas Elmqvist"
     lab_authors: ["Sanghyun Hong"]
@@ -420,11 +454,12 @@ papers:
     type: conference
     links:
       pdf: "https://arxiv.org/abs/2409.13109"
+      talk: "https://youtu.be/2z0_8lHbM04"
       supplemental: "https://osf.io/v7hu8"
 
   - title: "SoK: Watermarking for AI-Generated Content"
     thumbnail: "/assets/images/papers/sok-watermarking-for-ai-generated-content.jpg"
-    authors: "Xuandong Zhao, Sam Gunn, Miranda Christ, Jaiden Fairoze, Andres Fabrega, Nicholas Carlini, Milad Nasr, Sanghyun Hong, Florian Tramer, Sanjam Garg, Somesh Jha, Lei Li, Yu-Xiang Wang, and Dawn Song"
+    authors: "Xuandong Zhao, Sam Gunn, Miranda Christ, Jaiden Fairoze, Andres Fabrega, Nicholas Carlini, Sanjam Garg, Sanghyun Hong, Milad Nasr, Florian Tramer, Somesh Jha, Lei Li, Yu-Xiang Wang, and Dawn Song"
     lab_authors: ["Sanghyun Hong"]
     venue: "IEEE Symposium on Security and Privacy (IEEE S&P)"
     venue_short: "IEEE S&P"
@@ -454,7 +489,8 @@ papers:
     year: 2024
     type: journal
     links:
-      pdf: "https://eartharxiv.org/repository/view/5381"
+      pdf: "https://doi.org/10.1029/2024JH000223"
+      poster: "https://csdms.colorado.edu/csdms_wiki/images/Tsunami_neuralnetwork_stability.pdf"
 
   - title: "You Never Know: Quantization Induces Inconsistent Biases in Vision-Language Foundation Models"
     thumbnail: "/assets/images/papers/you-never-know-quantization-induces-inconsistent-biases.jpg"
@@ -466,6 +502,7 @@ papers:
     type: workshop
     links:
       pdf: "https://arxiv.org/abs/2410.20265"
+      poster: "https://neurips.cc/media/PosterPDFs/NeurIPS%202024/102370.png?t=1733270441.1846945"
 
   - title: "Privacy Backdoors: Enhancing Membership Inference through Poisoning Pre-trained Models"
     thumbnail: "/assets/images/papers/privacy-backdoors-enhancing-membership-inference-throug.jpg"
@@ -526,6 +563,7 @@ papers:
       pdf: "https://arxiv.org/abs/2405.13046"
       code: "https://github.com/OSU-STARLAB/LeaPformer"
       poster: "https://icml.cc/virtual/2024/poster/33810"
+      slides: "https://icml.cc/media/icml-2024/Slides/33810.pdf"
 
   - title: "Parameterized Physics-informed Neural Networks for Parameterized PDEs"
     thumbnail: "/assets/images/papers/parameterized-physics-informed-neural-networks-for-p.jpg"
@@ -541,6 +579,8 @@ papers:
       pdf: "https://proceedings.mlr.press/v235/cho24b.html"
       code: "https://github.com/WooJin-Cho/Parameterized-Physics-informed-Neural-Networks"
       poster: "https://icml.cc/virtual/2024/poster/33141"
+      talk: "https://icml.cc/virtual/2024/oral/35468"
+      slides: "https://icml.cc/media/icml-2024/Slides/33141.pdf"
 
   - title: "When Do 'More Contexts' Help with Sarcasm Recognition?"
     thumbnail: "/assets/images/papers/when-do-more-contexts-help-with-sarcasm-recognition.jpg"
@@ -577,6 +617,7 @@ papers:
     links:
       pdf: "https://openreview.net/forum?id=Cf4FJGmHRQ"
       code: "https://openreview.net/attachment?id=Cf4FJGmHRQ&name=supplementary_material"
+      poster: "https://iclr.cc/media/PosterPDFs/ICLR%202024/19165.png"
 
   - title: "Operator-learning-inspired Modeling of Neural Ordinary Differential Equations"
     thumbnail: "/assets/images/papers/operator-learning-inspired-modeling-of-neural-ordinary.jpg"
@@ -601,7 +642,7 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2211.12034"
       code: "https://github.com/leejaehoon2016/HyperGPA"
-      talk: "https://nips.cc/virtual/2023/80544"
+      poster: "https://nips.cc/virtual/2023/80544"
 
   - title: "BERT Lost Patience Won't Be Robust to Adversarial Slowdown"
     thumbnail: "/assets/images/papers/bert-lost-patience-won-t-be-robust-to-adversarial-slowd.jpg"
@@ -614,7 +655,7 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2310.19152"
       code: "https://github.com/ztcoalson/WAFFLE"
-      talk: "https://neurips.cc/virtual/2023/poster/71547"
+      poster: "https://neurips.cc/media/PosterPDFs/NeurIPS%202023/71547.png"
     bibtex: |
       @inproceedings{DBLP:conf/nips/CoalsonRB023,
         author    = {Zachary Coalson and Gabriel Ritter and Rakesh Bobba and Sanghyun Hong},
@@ -634,7 +675,7 @@ papers:
     links:
       pdf: "http://proceedings.mlr.press/v202/zhu23a/zhu23a.pdf"
       code: "https://github.com/schzhu/unforeseen-robustness"
-      talk: "https://icml.cc/virtual/2023/poster/23541"
+      poster: "https://icml.cc/media/PosterPDFs/ICML%202023/23541.png"
 
   - title: "Perceptual Pat: A Virtual Human Visual System for Iterative Visualization Design"
     thumbnail: "/assets/images/papers/perceptual-pat-a-virtual-human-visual-system-for-iterat.jpg"
@@ -683,7 +724,8 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2106.04690"
       code: "https://openreview.net/attachment?id=6yuil2_tn9a&name=supplementary_material"
-      talk: "https://nips.cc/virtual/2022/poster/54732"
+      poster: "https://neurips.cc/media/PosterPDFs/NeurIPS%202022/54732.png"
+      talk: "https://slideslive.com/38991809"
     bibtex: |
       @inproceedings{DBLP:conf/nips/0001CK22,
         author    = {Sanghyun Hong and Nicholas Carlini and Alexey Kurakin},
@@ -703,6 +745,7 @@ papers:
     links:
       pdf: "https://ieeexplore.ieee.org/document/9904490"
       code: "https://osf.io/spw49/?view_only=7fde2fc5e51f4d6682805c1dbb7420f6"
+      talk: "https://virtual.ieeevis.org/year/2022/paper_v-full-1448.html"
 
   - title: "Truth Serum: Poisoning Machine Learning Models to Reveal Their Secrets"
     thumbnail: "/assets/images/papers/truth-serum-poisoning-machine-learning-models-to-reveal.jpg"
@@ -737,6 +780,7 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2207.06066"
       code: "https://github.com/pmcsh04/AdamNODE"
+      talk: "https://icml.cc/virtual/2022/18694"
 
   - title: "Improving Cross-Platform Binary Analysis Using Representation Learning via Graph Alignment"
     thumbnail: "/assets/images/papers/improving-cross-platform-binary-analysis-using-repres.jpg"
@@ -748,7 +792,8 @@ papers:
     type: conference
     links:
       pdf: "https://conf.researchr.org/details/issta-2022/issta-2022-technical-papers/23/Improving-Cross-Platform-Binary-Analysis-using-Representation-Learning-via-Graph-Alig"
-      code: "https://github.com/yonsei-cysec/XBA"
+      code: "https://github.com/yonsei-sslab/XBA"
+      talk: "https://www.youtube.com/watch?v=rK1CDMauaZU"
 
   - title: "Data Poisoning Won't Save You From Facial Recognition"
     thumbnail: "/assets/images/papers/data-poisoning-won-t-save-you-from-facial-recognition.jpg"
@@ -788,7 +833,8 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2010.02432"
       code: "https://github.com/Sanghyun-Hong/DeepSloth"
-      talk: "https://iclr.cc/virtual/2021/poster/3283"
+      poster: "https://iclr.cc/virtual/2021/poster/3283"
+      talk: "https://iclr.cc/virtual/2021/spotlight/3384"
     bibtex: |
       @inproceedings{DBLP:conf/iclr/HongKMD21,
         author    = {Sanghyun Hong and Yigitcan Kaya and Ionut{-}Vlad Modoranu and Tudor Dumitras},
@@ -819,7 +865,8 @@ papers:
     year: 2021
     type: conference
     links:
-      talk: "https://www.usenix.org/conference/enigma2021/presentation/hong"
+      talk: "https://www.youtube.com/watch?v=UlXZkCbhlFI"
+      slides: "https://files.usenix.org/s3fs-public/cdn/enigma2021_slides_hong.pdf"
 
   - title: "How to 0wn NAS in Your Spare Time"
     thumbnail: "/assets/images/papers/how-to-0wn-nas-in-your-spare-time.jpg"
@@ -832,6 +879,8 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2002.06776"
       code: "https://github.com/Sanghyun-Hong/How-to-0wn-NAS-in-Your-Spare-Time"
+      poster: "https://iclr.cc/virtual_2020/poster_S1erpeBFPB.html"
+      talk: "https://slideslive.com/38926168"
     bibtex: |
       @inproceedings{DBLP:conf/iclr/HongDKDD20,
         author    = {Sanghyun Hong and Michael Davinroy and Yigitcan Kaya and
@@ -841,7 +890,6 @@ papers:
         publisher = {OpenReview.net},
         year      = {2020}
       }
-      poster: "https://iclr.cc/virtual_2020/poster_S1erpeBFPB.html"
 
   - title: "Terminal Brain Damage: Exposing the Graceless Degradation in Deep Neural Networks Under Hardware Fault Attacks"
     thumbnail: "/assets/images/papers/terminal-brain-damage-exposing-the-graceless-degradatio.jpg"
@@ -877,6 +925,8 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/1810.07052"
       code: "https://github.com/yigitcankaya/Shallow-Deep-Networks"
+      poster: "https://icml.cc/virtual/2019/poster/3840"
+      talk: "https://icml.cc/virtual/2019/oral/4843"
 
   - title: "Poster: On the Feasibility of Training Neural Networks with Visibly Watermarked Dataset"
     thumbnail: "/assets/images/papers/poster-on-the-feasibility-of-training-neural-networks-w.jpg"
@@ -889,14 +939,15 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/1902.10854"
       code: "https://github.com/Sanghyun-Hong/DeepStamp"
+      poster: "https://sanghyun-hong.github.io/docs/posters/ndss19_poster.pdf"
 
   - title: "Peek-a-Boo: Inferring Program Behaviors in a Virtualized Infrastructure without Introspection"
     thumbnail: "/assets/images/papers/peek-a-boo-inferring-program-behaviors-in-a-virtuali.jpg"
     authors: "Sanghyun Hong, Alina Nicolae, Abhinav Srivastava, and Tudor Dumitraș"
     lab_authors: ["Sanghyun Hong"]
-    venue: "Computer & Security (COSE)"
+    venue: "Computers & Security (COSE)"
     venue_short: "COSE"
-    year: 2019
+    year: 2018
     type: journal
     links:
       pdf: "https://www.sciencedirect.com/science/article/pii/S016740481830244X"
@@ -923,6 +974,7 @@ papers:
     type: conference
     links:
       pdf: "https://link.springer.com/chapter/10.1007/978-3-319-94301-5_7"
+      slides: "https://sanghyun-hong.github.io/docs/presentations/Hong_PAGE_PPT.pdf"
 
   - title: "On Integrating Knowledge Graph Embedding into SPARQL Query Processing"
     thumbnail: "/assets/images/papers/on-integrating-knowledge-graph-embedding-into-sparql.jpg"
@@ -933,7 +985,7 @@ papers:
     year: 2018
     type: conference
     links:
-      pdf: "https://ieeexplore.ieee.org/abstract/document/8456381"
+      pdf: "https://doi.org/10.1109/ICWS.2018.00064"
 
   - title: "SENA: Preserving Social Structure for Network Embedding"
     thumbnail: "/assets/images/papers/sena-preserving-social-structure-for-network-embedd.jpg"
@@ -956,3 +1008,4 @@ papers:
     type: workshop
     links:
       pdf: "https://arxiv.org/abs/1701.04739"
+      slides: "https://sanghyun-hong.github.io/docs/presentations/Hong_SDemon.pdf"
