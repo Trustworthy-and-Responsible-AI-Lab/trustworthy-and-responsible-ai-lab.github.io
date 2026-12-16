@@ -119,7 +119,7 @@ papers:
     links:
       pdf: "https://arxiv.org/abs/2602.16977"
       code: "https://github.com/Trustworthy-and-Responsible-AI-Lab/Fail-Closed-Alignment"
-      poster: "https://neurips.cc/virtual/2026/poster/149405"
+      poster: "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149405.png"
     bibtex: |
       @inproceedings{coalson2026failclosed,
         author    = {Zachary Coalson and Sanghyun Hong},
