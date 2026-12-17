@@ -43,16 +43,6 @@ preprints:
     links:
       pdf: "https://arxiv.org/abs/2501.06686"
 
-  - title: "PrisonBreak: Jailbreaking Large Language Models with at Most Twenty-Five Targeted Bit-flips"
-    thumbnail: "/assets/images/papers/prisonbreak-jailbreaking-large-language-models-with-few.jpg"
-    authors: "Zachary Coalson, Jeonghyun Woo, Chris S. Lin, Joyce Qu, Yu Sun, Shiyang Chen, Lishan Yang, Gururaj Saileshwar, Prashant Nair, Bo Fang, and Sanghyun Hong"
-    lab_authors: ["Zachary Coalson", "Sanghyun Hong"]
-    venue: "arXiv Preprint"
-    year: 2024
-    type: preprint
-    links:
-      pdf: "https://arxiv.org/abs/2412.07192"
-
   - title: "Certified Robustness to Clean-label Poisoning Using Diffusion Denoising"
     thumbnail: "/assets/images/papers/certified-robustness-to-clean-label-poisoning-using-dif.jpg"
     authors: "Sanghyun Hong, Nicholas Carlini, and Alexey Kurakin"
@@ -85,6 +75,18 @@ preprints:
       code: "https://github.com/Sanghyun-Hong/Gradient-Shaping"
 
 papers:
+  - title: "PrisonBreak: Jailbreaking LLMs with at Most Twenty-Five Targeted Bit-flips"
+    thumbnail: "/assets/images/papers/prisonbreak-jailbreaking-large-language-models-with-few.jpg"
+    authors: "Zachary Coalson, Jeonghyun Woo, Chris S. Lin, Joyce Qu, Yu Sun, Shiyang Chen, Lishan Yang, Gururaj Saileshwar, Prashant J. Nair, Bo Fang, and Sanghyun Hong"
+    lab_authors: ["Zachary Coalson", "Sanghyun Hong"]
+    venue: "International Conference on Learning Representations (ICLR)"
+    venue_short: "ICLR"
+    year: 2027
+    type: conference
+    highlight: true
+    links:
+      pdf: "https://arxiv.org/abs/2412.07192"
+
   - title: "Who Enforces CSP Correctly? Automated CSP Bug Discovery and Specification-Guided Validation"
     authors: "Changoo Lee, Yongbi Son, Sanghyun Hong, and Sooel Son"
     lab_authors: ["Sanghyun Hong"]
